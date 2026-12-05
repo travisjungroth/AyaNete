@@ -379,7 +379,7 @@ Nestled in a **serene location in Paoyhan**, our retreats provide a secluded and
 </div>
 <p class="aya-note">If you require a longer dieta, please get in touch with us. Additional dates may be made available according to your needs.</p>
 </div>
-
+"""
     mainButton = "Contact Us"
     mainButtonRef = "/contact" # Slug of the page
 
