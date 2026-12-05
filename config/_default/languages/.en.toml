@@ -22,12 +22,14 @@ contentDir = "content/en"
 .aya-calendar {
   margin: 32px 0;
 }
-.aya-year {
-  text-align: center;
-  font-size: 14px;
-  letter-spacing: 5px;
-  margin: 30px 0 24px;
-  font-weight: 500;
+.aya-calendar .aya-year {
+  text-align: left;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: normal;
+  margin: 36px 0 22px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(100, 80, 60, 0.25);
 }
 .aya-grid {
   display: grid;
@@ -37,17 +39,18 @@ contentDir = "content/en"
 .aya-month {
   background: rgba(255, 255, 255, 0.25);
   border: 1px solid rgba(100, 80, 60, 0.12);
-  padding: 22px;
+  padding: 20px 22px;
   border-radius: 3px;
 }
-.aya-month-title {
-  font-size: 17px;
+.aya-calendar .aya-month-title {
+  font-size: 20px;
   font-weight: 600;
   color: #66533e;
-  margin-bottom: 16px;
+  margin: 0 0 12px;
+  line-height: 1.3;
 }
 .aya-event {
-  padding: 12px 0;
+  padding: 10px 0;
 }
 .aya-event + .aya-event {
   border-top: 1px solid rgba(100, 80, 60, 0.15);
@@ -62,12 +65,16 @@ contentDir = "content/en"
   margin-top: 4px;
 }
 .aya-note {
-  text-align: center;
+  text-align: left;
   font-size: 14px;
   font-style: italic;
   margin-top: 28px;
 }
 @media (max-width: 600px) {
+  .aya-calendar .aya-year {
+    font-size: 27px;
+    margin: 30px 0 18px;
+  }
   .aya-grid {
     grid-template-columns: 1fr;
     gap: 12px;
@@ -75,28 +82,31 @@ contentDir = "content/en"
   .aya-month {
     padding: 18px;
   }
+  .aya-calendar .aya-month-title {
+    font-size: 19px;
+  }
 }
 </style>
 
 <div class="aya-calendar">
-<div class="aya-year">2027</div>
+<h2 class="aya-year">Calendar 2027</h2>
 <div class="aya-grid">
 <div class="aya-month">
-<div class="aya-month-title">January</div>
+<h3 class="aya-month-title">January</h3>
 <div class="aya-event">
 <div class="aya-date">January 5 – 14</div>
 <div class="aya-program">10-Day Master Plant Dieta</div>
 </div>
 </div>
 <div class="aya-month">
-<div class="aya-month-title">April</div>
+<h3 class="aya-month-title">April</h3>
 <div class="aya-event">
 <div class="aya-date">April 18 – 27</div>
 <div class="aya-program">10-Day Master Plant Dieta</div>
 </div>
 </div>
 <div class="aya-month">
-<div class="aya-month-title">May – June</div>
+<h3 class="aya-month-title">May – June</h3>
 <div class="aya-event">
 <div class="aya-date">May 23 – June 2</div>
 <div class="aya-program">11-Day Master Plant Dieta</div>
@@ -111,7 +121,7 @@ contentDir = "content/en"
 </div>
 </div>
 <div class="aya-month">
-<div class="aya-month-title">July – August</div>
+<h3 class="aya-month-title">July – August</h3>
 <div class="aya-event">
 <div class="aya-date">July 22 – August 5</div>
 <div class="aya-program">15-Day Amazon &amp; Andes Journey</div>
@@ -126,14 +136,14 @@ contentDir = "content/en"
 </div>
 </div>
 <div class="aya-month">
-<div class="aya-month-title">August – September</div>
+<h3 class="aya-month-title">August – September</h3>
 <div class="aya-event">
 <div class="aya-date">August 12 – September 1</div>
 <div class="aya-program">21-Day Master Plant Residency</div>
 </div>
 </div>
 <div class="aya-month">
-<div class="aya-month-title">October – November</div>
+<h3 class="aya-month-title">October – November</h3>
 <div class="aya-event">
 <div class="aya-date">October 9 – 19</div>
 <div class="aya-program">11-Day Master Plant Dieta</div>
@@ -148,24 +158,24 @@ contentDir = "content/en"
 </div>
 </div>
 <div class="aya-month">
-<div class="aya-month-title">November</div>
+<h3 class="aya-month-title">November</h3>
 <div class="aya-event">
 <div class="aya-date">November 20 – 26</div>
 <div class="aya-program">7-Day Ayahuasca Retreat</div>
 </div>
 </div>
 <div class="aya-month">
-<div class="aya-month-title">December</div>
+<h3 class="aya-month-title">December</h3>
 <div class="aya-event">
 <div class="aya-date">December 4 – 18</div>
 <div class="aya-program">15-Day Master Plant Dieta</div>
 </div>
 </div>
 </div>
-<div class="aya-year">2028</div>
+<h2 class="aya-year">Calendar 2028</h2>
 <div class="aya-grid">
 <div class="aya-month">
-<div class="aya-month-title">January</div>
+<h3 class="aya-month-title">January</h3>
 <div class="aya-event">
 <div class="aya-date">January 5 – 15</div>
 <div class="aya-program">11-Day Master Plant Dieta</div>
