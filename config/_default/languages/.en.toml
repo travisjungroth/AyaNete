@@ -18,34 +18,193 @@ contentDir = "content/en"
     intro= """
 ### Authentic Ayahuasca dietas in the Amazon.
 
-## 2027 Retreat Dates
+<style>
+.aya-calendar {
+  margin: 32px 0;
+}
 
-| Period | Dates | Program |
-|---|---|---|
-| **January** | January 5 – 14 | *10-Day Master Plant Dieta* |
-| **April** | April 18 – 27 | *10-Day Master Plant Dieta* |
-| **May – June** | May 23 – June 2 | *11-Day Master Plant Dieta* |
-| **May – June** | June 10 – 24 | *15-Day Master Plant Dieta* |
-| **May – June** | May 23 – June 24 | *Full 33-Day Master Plant Dieta* |
-| **July – August** | July 22 – August 5 | *15-Day Amazon & Andes Journey* |
-| **July – August** | July 22 – 28 | *7-Day Ayahuasca Retreat* |
-| **July – August** | July 29 – August 5 | *Cusco Journey* |
-| **August – September** | August 12 – September 1 | *21-Day Master Plant Residency* |
-| **October – November** | October 9 – 19 | *11-Day Master Plant Dieta* |
-| **October – November** | October 27 – November 10 | *15-Day Master Plant Dieta* |
-| **October – November** | October 9 – November 10 | *Full 33-Day Master Plant Dieta* |
-| **November** | November 20 – 26 | *7-Day Ayahuasca Retreat* |
-| **December** | December 4 – 18 | *15-Day Master Plant Dieta* |
+.aya-year {
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 5px;
+  margin: 30px 0 24px;
+  font-weight: 500;
+}
 
----
+.aya-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
 
-## 2028 Retreat Dates
+.aya-month {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(100, 80, 60, 0.12);
+  padding: 22px;
+  border-radius: 3px;
+}
 
-| Period | Dates | Program |
-|---|---|---|
-| **January** | January 5 – 15 | *11-Day Master Plant Dieta* |
+.aya-month-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #66533e;
+  margin-bottom: 16px;
+}
 
-*If you require a longer dieta, please get in touch with us. Additional dates may be made available according to your needs.*
+.aya-event {
+  padding: 12px 0;
+}
+
+.aya-event + .aya-event {
+  border-top: 1px solid rgba(100, 80, 60, 0.15);
+}
+
+.aya-date {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.aya-program {
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.aya-note {
+  text-align: center;
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+  .aya-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .aya-month {
+    padding: 18px;
+  }
+}
+</style>
+
+<div class="aya-calendar">
+
+  <div class="aya-year">2027</div>
+
+  <div class="aya-grid">
+
+    <div class="aya-month">
+      <div class="aya-month-title">January</div>
+      <div class="aya-event">
+        <div class="aya-date">January 5 – 14</div>
+        <div class="aya-program">10-Day Master Plant Dieta</div>
+      </div>
+    </div>
+
+    <div class="aya-month">
+      <div class="aya-month-title">April</div>
+      <div class="aya-event">
+        <div class="aya-date">April 18 – 27</div>
+        <div class="aya-program">10-Day Master Plant Dieta</div>
+      </div>
+    </div>
+
+    <div class="aya-month">
+      <div class="aya-month-title">May – June</div>
+      <div class="aya-event">
+        <div class="aya-date">May 23 – June 2</div>
+        <div class="aya-program">11-Day Master Plant Dieta</div>
+      </div>
+      <div class="aya-event">
+        <div class="aya-date">June 10 – 24</div>
+        <div class="aya-program">15-Day Master Plant Dieta</div>
+      </div>
+      <div class="aya-event">
+        <div class="aya-date">May 23 – June 24</div>
+        <div class="aya-program">Full 33-Day Dieta</div>
+      </div>
+    </div>
+
+    <div class="aya-month">
+      <div class="aya-month-title">July – August</div>
+      <div class="aya-event">
+        <div class="aya-date">July 22 – August 5</div>
+        <div class="aya-program">15-Day Amazon & Andes Journey</div>
+      </div>
+      <div class="aya-event">
+        <div class="aya-date">July 22 – 28</div>
+        <div class="aya-program">7-Day Ayahuasca Retreat</div>
+      </div>
+      <div class="aya-event">
+        <div class="aya-date">July 29 – August 5</div>
+        <div class="aya-program">Cusco Journey</div>
+      </div>
+    </div>
+
+    <div class="aya-month">
+      <div class="aya-month-title">August – September</div>
+      <div class="aya-event">
+        <div class="aya-date">August 12 – September 1</div>
+        <div class="aya-program">21-Day Master Plant Residency</div>
+      </div>
+    </div>
+
+    <div class="aya-month">
+      <div class="aya-month-title">October – November</div>
+      <div class="aya-event">
+        <div class="aya-date">October 9 – 19</div>
+        <div class="aya-program">11-Day Master Plant Dieta</div>
+      </div>
+      <div class="aya-event">
+        <div class="aya-date">October 27 – November 10</div>
+        <div class="aya-program">15-Day Master Plant Dieta</div>
+      </div>
+      <div class="aya-event">
+        <div class="aya-date">October 9 – November 10</div>
+        <div class="aya-program">Full 33-Day Dieta</div>
+      </div>
+    </div>
+
+    <div class="aya-month">
+      <div class="aya-month-title">November</div>
+      <div class="aya-event">
+        <div class="aya-date">November 20 – 26</div>
+        <div class="aya-program">7-Day Ayahuasca Retreat</div>
+      </div>
+    </div>
+
+    <div class="aya-month">
+      <div class="aya-month-title">December</div>
+      <div class="aya-event">
+        <div class="aya-date">December 4 – 18</div>
+        <div class="aya-program">15-Day Master Plant Dieta</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="aya-year">2028</div>
+
+  <div class="aya-grid">
+    <div class="aya-month">
+      <div class="aya-month-title">January</div>
+      <div class="aya-event">
+        <div class="aya-date">January 5 – 15</div>
+        <div class="aya-program">11-Day Master Plant Dieta</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="aya-note">
+    If you require a longer dieta, please get in touch
+    with us. Additional dates may be made available
+    according to your needs.
+  </p>
+
+</div>
+
 
 What makes our healing center truly special is that it is **family-owned and operated by the Shipibo people**, the guardians of ancestral plant medicine. Unlike many other centers, our deep-rooted connection to this tradition grants unparalleled access to authentic Shipibo shamans, offering you a **profound and immersive healing experience**.
 
