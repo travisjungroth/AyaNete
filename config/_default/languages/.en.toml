@@ -158,21 +158,11 @@ contentDir = "content/en"
 </div>
 </div>
 <div class="aya-month">
-<h3 class="aya-month-title">July – August</h3>
-<div class="aya-event">
-<div class="aya-date">July 22 – August 5</div>
-<div class="aya-program">15-Day Amazon &amp; Andes Journey</div>
-<div class="aya-pending">Price to be confirmed</div>
-</div>
+<h3 class="aya-month-title">July</h3>
 <div class="aya-event">
 <div class="aya-date">July 22 – 28</div>
 <div class="aya-program">7-Day Ayahuasca Retreat</div>
 <div class="aya-event-price">$1,200<span class="aya-currency">USD</span></div>
-</div>
-<div class="aya-event">
-<div class="aya-date">July 29 – August 5</div>
-<div class="aya-program">Cusco Journey</div>
-<div class="aya-pending">Price to be confirmed</div>
 </div>
 </div>
 <div class="aya-month">
